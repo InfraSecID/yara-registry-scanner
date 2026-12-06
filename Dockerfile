@@ -2,7 +2,7 @@
 
 # ---- build -----------------------------------------------------------------
 # Alpine 3.21 ships YARA 4.5.x; go-yara v4.3.4 requires libyara >= 4.3.
-FROM golang:1.22-alpine3.21 AS builder
+FROM golang:1.25-alpine3.21 AS builder
 
 RUN apk add --no-cache build-base pkgconf yara-dev wget
 
