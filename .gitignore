@@ -1,0 +1,46 @@
+# Binaries
+/scanner
+/dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go
+*.test
+*.out
+coverage.txt
+coverage.html
+
+# Compiled YARA rules
+*.yarc
+
+# Environments and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Scanner temp data
+/tmp/
+/tmp/scans/
+/scans/
+*.tar
+*.tar.gz
+
+# Tooling
+.idea/
+.vscode/
+.DS_Store
+bin/
+.golangci-lint-cache/
+
+# Local reports
+gitleaks-report.json
+govulncheck.txt
+trivy-report.*
+yara-report.json
+tests/harness/report.json
+__pycache__/*.pyc

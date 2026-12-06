@@ -1,0 +1,6 @@
+# HARMLESS TEST FIXTURE - NOT A MINER.
+# These are literal configuration strings for YARA testing only.
+
+miner_binary = xmrig
+pool_url = stratum+tcp://pool.invalid:3333
+donate_level = 1

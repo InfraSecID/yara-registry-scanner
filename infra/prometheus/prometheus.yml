@@ -1,0 +1,17 @@
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+  external_labels:
+    monitor: yara-registry-scanner
+
+scrape_configs:
+  - job_name: scanner
+    metrics_path: /metrics
+    static_configs:
+      - targets: ["scanner:8080"]
+        labels:
+          service: yara-registry-scanner
+
+  - job_name: prometheus
+    static_configs:
+      - targets: ["localhost:9090"]

@@ -1,0 +1,5 @@
+Hello from the yara-registry-scanner benign fixture.
+
+This file contains no executable code, no mining configuration, no wallet
+material and no shell commands. It exists so the YARA rules can be tested for
+false positives on ordinary container filesystem content.
