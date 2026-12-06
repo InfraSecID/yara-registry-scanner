@@ -178,6 +178,14 @@ yang menjalankan Docker:
 | Prometheus | [http://localhost:9090](http://localhost:9090) | Tidak memakai login; Compose hanya memublikasikan port ke loopback. |
 | Grafana | [http://localhost:3000](http://localhost:3000) | Username: `admin`. Password: `GRAFANA_ADMIN_PASSWORD` dari `.env`. |
 
+### Tangkapan layar
+
+![Dashboard Keamanan](docs/images/Security%20Dashboard.png)
+
+![Prometheus](docs/images/prometheus.png)
+
+![Grafana](docs/images/grafana.png)
+
 Dashboard mendukung akun lokal dan OIDC opsional. Isi `OIDC_ISSUER`,
 `OIDC_CLIENT_ID`, `OIDC_CLIENT_SECRET`, dan `OIDC_CALLBACK_URL` secara lengkap
 untuk mengaktifkan SSO; akun OIDC baru mendapat role viewer sampai diubah admin.

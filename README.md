@@ -215,6 +215,14 @@ machine running Docker:
 | Prometheus | [http://localhost:9090](http://localhost:9090) | No login is configured; Compose binds this port to loopback only. |
 | Grafana | [http://localhost:3000](http://localhost:3000) | Username: `admin`. Password: `GRAFANA_ADMIN_PASSWORD` from `.env`. |
 
+### Screenshots
+
+![Security Dashboard](docs/images/Security%20Dashboard.png)
+
+![Prometheus](docs/images/prometheus.png)
+
+![Grafana](docs/images/grafana.png)
+
 The scanner dashboard supports local accounts and optional OIDC. Configure
 `OIDC_ISSUER`, `OIDC_CLIENT_ID`, `OIDC_CLIENT_SECRET`, and `OIDC_CALLBACK_URL`
 together to enable SSO; new OIDC accounts receive the viewer role until an
