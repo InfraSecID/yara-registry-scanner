@@ -32,7 +32,7 @@ RUN CGO_ENABLED=1 GOOS=linux go build \
       -o /out/scanner ./cmd/scanner
 
 # ---- runtime ---------------------------------------------------------------
-FROM alpine:3.21
+FROM alpine:3.25
 
 RUN apk add --no-cache yara ca-certificates tzdata \
     && addgroup -S -g 65532 scanner \
